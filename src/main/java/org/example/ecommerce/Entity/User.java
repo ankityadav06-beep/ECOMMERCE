@@ -10,7 +10,7 @@ import java.util.Set;
 
 @Getter@Setter
 @Entity
-@Table(name = "USER")
+@Table(name = "users")
 public class User {
 
     @Id
@@ -22,6 +22,8 @@ public class User {
     private String role;
     @Column(nullable = false,unique = true)
     private String email;
+    @Column(nullable = false,unique = true)
+    private String passhash;
 
 @ManyToOne(fetch = FetchType.EAGER)
 @JoinColumn(name = "role_id")

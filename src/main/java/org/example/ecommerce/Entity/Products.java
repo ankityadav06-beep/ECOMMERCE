@@ -22,4 +22,8 @@ public class Products {
     @JoinColumn(name = "category_id")
     private Category category;
 
+    @OneToOne(fetch = FetchType.EAGER)
+    @JoinColumn(name = "inventory_id")
+    private Inventory inventory;
+
 }
