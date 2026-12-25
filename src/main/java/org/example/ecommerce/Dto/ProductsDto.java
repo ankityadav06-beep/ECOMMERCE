@@ -13,9 +13,8 @@ import java.math.BigDecimal;
 
 public class ProductsDto {
 
-   private ProductsDto productsDto(){
-       return null;
-   }
+   private ProductsDto (){}
+
 
    public record CreateProductReq(@NotBlank(message = "name of produt cant be null") String name ,
                                   String desc, @Min(0) Long intialqty, BigDecimal price,

@@ -8,6 +8,7 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
 public class UserDto {
+    private UserDto(){}
 
    //hm record ka isliye use krree h cuz isme fir apne ko annotations
    // ka use ni krna hoga like of getter and setter and allargconstructor and all

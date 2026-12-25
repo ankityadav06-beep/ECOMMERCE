@@ -6,7 +6,7 @@ import java.math.BigDecimal;
 import java.util.List;
 
 public class CartDto {
-    private CartDto cartDto(){}
+    private CartDto (){}
 
     public  record  AddToCartReq(@NotNull Long  productid,Long quantity){}
     public record UpdateCartItemReq(Long quantity){}
